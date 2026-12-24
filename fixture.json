@@ -1,0 +1,10 @@
+{"candidate":"demo-v2","asOf":"2026-12-24","tests":[
+{"id":"T01","observedBuild":"demo-v1","status":"PASS","critical":true,"expected":{"rule":"R01","decision":"HOLD"}},
+{"id":"T02","observedBuild":"demo-v2","status":"FAILED","critical":true,"expected":{"rule":"R02","decision":"HOLD"}},
+{"id":"T03","observedBuild":"demo-v2","status":"BLOCKED","critical":true,"expected":{"rule":"R03","decision":"HOLD"}},
+{"id":"T04","observedBuild":"demo-v2","status":"FAILED","critical":false,"waiver":{"id":"APP-7","build":"demo-v2","owner":"Synthetic reviewer","risk":"Tooltip layout misaligns","expiry":"2026-12-27"},"expected":{"rule":"R04","decision":"CONDITIONAL"}},
+{"id":"T05","observedBuild":"demo-v2","status":"FAILED","critical":false,"waiver":{"id":"APP-8","build":"demo-v2","owner":"Synthetic reviewer","risk":"Spacing issue","expiry":"2026-12-24"},"expected":{"rule":"R04","decision":"HOLD"}},
+{"id":"T06","observedBuild":"demo-v2","status":"PASS","critical":true,"expected":{"rule":"R05","decision":"QA_READY"}},
+{"id":"T07","observedBuild":"","status":"PASS","critical":true,"expected":{"rule":"R01","decision":"HOLD"}},
+{"id":"T08","observedBuild":"demo-v2","status":"FAILED","critical":true,"waiver":{"id":"APP-9","build":"demo-v2","owner":"Synthetic reviewer","risk":"Invalid","expiry":"2026-12-30"},"expected":{"rule":"R02","decision":"HOLD"}}
+]}

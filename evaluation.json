@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "id": "T01",
+      "rule": "R01",
+      "decision": "HOLD"
+    },
+    {
+      "id": "T02",
+      "rule": "R02",
+      "decision": "HOLD"
+    },
+    {
+      "id": "T03",
+      "rule": "R03",
+      "decision": "HOLD"
+    },
+    {
+      "id": "T04",
+      "rule": "R04",
+      "decision": "CONDITIONAL"
+    },
+    {
+      "id": "T05",
+      "rule": "R04",
+      "decision": "HOLD"
+    },
+    {
+      "id": "T06",
+      "rule": "R05",
+      "decision": "QA_READY"
+    },
+    {
+      "id": "T07",
+      "rule": "R01",
+      "decision": "HOLD"
+    },
+    {
+      "id": "T08",
+      "rule": "R02",
+      "decision": "HOLD"
+    }
+  ],
+  "releaseDecision": "HOLD"
+}
